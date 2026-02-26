@@ -83,7 +83,7 @@ public class Main {
         }
         System.out.print("Ko tìm thấy");
     }
-    public static void search(){
+    public static void tìmKiem(){
         System.out.print("Tìm kiếm bệnh nhân: ");
         String name = sc.nextLine();
         for (Patient p : patients){
@@ -94,7 +94,7 @@ public class Main {
             }
         }
     }
-    public static void displayPatients() {
+    public static void in() {
         if (patients.isEmpty()) {
             System.out.println("Danh sách rỗng!");
             return;
